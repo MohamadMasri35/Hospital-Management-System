@@ -1,0 +1,36 @@
+1000
+Operations Department
+1
+1001
+Operations Department
+1
+2000
+Emergency department
+2
+3000
+Maternity Department
+3
+2001
+Emergency department
+1
+3001
+Maternity Department
+2
+3002
+Maternity Department
+1
+1002
+Operations Department
+1
+3003
+Maternity Department
+2
+1003
+Operations Department
+1
+3004
+Maternity Department
+2
+1004
+Operations Department
+1
